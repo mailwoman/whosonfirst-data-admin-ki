@@ -9,7 +9,19 @@
     "geom:bbox":"172.984,1.42,172.984,1.42",
     "geom:latitude":1.42,
     "geom:longitude":172.984,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Gilbert Islands",
+    "gn:country_code":"KI",
+    "gn:dem":-9999,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":2110215,
+    "gn:latitude":1.42,
+    "gn:longitude":172.984,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Gilbert Islands",
     "gn:population":83683,
+    "gn:timezone":"Pacific/Tarawa",
     "iso:country":"KI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 2110215 (Gilbert Islands): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2110215"
+        },
+        {
+            "citation":"GeoNames row 2110215: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/2110215"
         }
     ],
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094850,
-    "wof:lastmodified":1795802322,
+    "wof:lastmodified":1795932769,
     "wof:name":"Gilbert Islands",
     "wof:parent_id":85632709,
     "wof:placetype":"region",

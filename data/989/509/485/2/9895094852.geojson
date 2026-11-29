@@ -9,7 +9,19 @@
     "geom:bbox":"-171.678,-2.808,-171.678,-2.808",
     "geom:latitude":-2.808,
     "geom:longitude":-171.678,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Phoenix Islands",
+    "gn:country_code":"KI",
+    "gn:dem":-9999,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521379,
+    "gn:latitude":-2.808,
+    "gn:longitude":-171.678,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Phoenix Islands",
     "gn:population":41,
+    "gn:timezone":"Pacific/Kanton",
     "iso:country":"KI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 7521379 (Phoenix Islands): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/7521379"
+        },
+        {
+            "citation":"GeoNames row 7521379: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/7521379"
         }
     ],
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094852,
-    "wof:lastmodified":1795802322,
+    "wof:lastmodified":1795932769,
     "wof:name":"Phoenix Islands",
     "wof:parent_id":85632709,
     "wof:placetype":"region",

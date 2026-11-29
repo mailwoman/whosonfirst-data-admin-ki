@@ -9,7 +9,19 @@
     "geom:bbox":"-157.475,1.942,-157.475,1.942",
     "geom:latitude":1.942,
     "geom:longitude":-157.475,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Line Islands",
+    "gn:country_code":"KI",
+    "gn:dem":-9999,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":4030940,
+    "gn:latitude":1.942,
+    "gn:longitude":-157.475,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Line Islands",
     "gn:population":8809,
+    "gn:timezone":"Pacific/Kiritimati",
     "iso:country":"KI",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 4030940 (Line Islands): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/4030940"
+        },
+        {
+            "citation":"GeoNames row 4030940: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/4030940"
         }
     ],
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094851,
-    "wof:lastmodified":1795802322,
+    "wof:lastmodified":1795932769,
     "wof:name":"Line Islands",
     "wof:parent_id":85632709,
     "wof:placetype":"region",

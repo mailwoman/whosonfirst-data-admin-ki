@@ -16,62 +16,114 @@
     "lbl:bbox":"172.95462,3.30342,172.99462,3.34342",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=cat privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=ceb privateuse=variant: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:ceb_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=ces privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:ces_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=dan privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:dan_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=deu privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=eng privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=est privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:est_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=fao privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:fao_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=fin privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:fin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=fra privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=hrv privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:hrv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=ita privateuse=variant: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:ita_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=nld privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=pol privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=por privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=slv privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:slv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=spa privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=swe privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:swe_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=Makin language=vie privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:vie_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=\u30de\u30ad\u30f3\u5cf6 language=jpn privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:jpn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=\ub9c8\ud0a8 \uc12c language=kor privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=\u041c\u0430\u043a\u0438\u043d language=rus privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890429785 name=\u99ac\u91d1\u7fa4\u5cf6 language=zho privateuse=preferred: \"All names rows come from wd Q867455, the Makin atoll, which is also attached to Makin Village 890451697; Kiebu is a separate village.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
-    "name:cat_x_preferred":[
-        "Makin"
-    ],
     "name:ceb_x_preferred":[
         "Makin Island"
-    ],
-    "name:ceb_x_variant":[
-        "Makin"
-    ],
-    "name:ces_x_preferred":[
-        "Makin"
-    ],
-    "name:dan_x_preferred":[
-        "Makin"
-    ],
-    "name:deu_x_preferred":[
-        "Makin"
     ],
     "name:ell_x_preferred":[
         "\u039c\u03b1\u03ba\u03af\u03bd \u039d\u03ae\u03c3\u03bf\u03c2"
     ],
-    "name:eng_x_preferred":[
-        "Makin"
-    ],
-    "name:est_x_preferred":[
-        "Makin"
-    ],
-    "name:fao_x_preferred":[
-        "Makin"
-    ],
     "name:fas_x_preferred":[
         "\u0645\u0627\u06a9\u06cc\u0646"
     ],
-    "name:fin_x_preferred":[
-        "Makin"
-    ],
-    "name:fra_x_preferred":[
-        "Makin"
-    ],
-    "name:hrv_x_preferred":[
-        "Makin"
-    ],
     "name:ita_x_preferred":[
         "Isole Makin"
-    ],
-    "name:ita_x_variant":[
-        "Makin"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30de\u30ad\u30f3\u5cf6"
-    ],
-    "name:kor_x_preferred":[
-        "\ub9c8\ud0a8 \uc12c"
     ],
     "name:lit_x_preferred":[
         "Makinas"
@@ -79,35 +131,8 @@
     "name:mkd_x_preferred":[
         "\u041c\u0430\u043a\u0438\u043d\u0441\u043a\u0438 \u041e\u0441\u0442\u0440\u043e\u0432\u0438"
     ],
-    "name:nld_x_preferred":[
-        "Makin"
-    ],
-    "name:pol_x_preferred":[
-        "Makin"
-    ],
-    "name:por_x_preferred":[
-        "Makin"
-    ],
-    "name:rus_x_preferred":[
-        "\u041c\u0430\u043a\u0438\u043d"
-    ],
-    "name:slv_x_preferred":[
-        "Makin"
-    ],
-    "name:spa_x_preferred":[
-        "Makin"
-    ],
-    "name:swe_x_preferred":[
-        "Makin"
-    ],
     "name:tur_x_preferred":[
         "Makin Adas\u0131"
-    ],
-    "name:vie_x_preferred":[
-        "Makin"
-    ],
-    "name:zho_x_preferred":[
-        "\u99ac\u91d1\u7fa4\u5cf6"
     ],
     "qs:name":"Kiebu Village",
     "qs:photos_9r":0,
@@ -136,7 +161,7 @@
         }
     ],
     "wof:id":890429785,
-    "wof:lastmodified":1690938160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiebu Village",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

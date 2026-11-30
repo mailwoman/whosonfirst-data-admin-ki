@@ -16,6 +16,92 @@
     "lbl:bbox":"-160.39814,4.67384,-160.35814,4.71384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=ces privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:ces_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=deu privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=eng privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=epo privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:epo_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=est privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:est_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=fin privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:fin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=fra privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=hrv privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:hrv_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=ind privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=ita privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=lit privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:lit_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=nld privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=por privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=spa privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=swe privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:swe_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=Teraina language=tur privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=\u30c6\u30e9\u30a4\u30ca\u5cf6 language=jpn privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:jpn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=\ud14c\ub77c\uc774\ub098\uc12c language=kor privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=\u0422\u0435\u0440\u0430\u0438\u043d\u0430 language=mkd privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:mkd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=\u0422\u0435\u0440\u0430\u0438\u043d\u0430 language=rus privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890445655 name=\u6cf0\u62c9\u4f0a\u7d0d\u5cf6 language=zho privateuse=preferred: \"The names come from wd Q911037, Teraina island (county 890445651), which is attached to three village records.\"",
+            "property":"name:zho_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -28,80 +114,17 @@
     "name:ceb_x_preferred":[
         "Teraina Island"
     ],
-    "name:ces_x_preferred":[
-        "Teraina"
-    ],
-    "name:deu_x_preferred":[
-        "Teraina"
-    ],
     "name:ell_x_preferred":[
         "\u03a4\u03b5\u03c1\u03ac\u03b9\u03bd\u03b1"
     ],
-    "name:eng_x_preferred":[
-        "Teraina"
-    ],
-    "name:epo_x_preferred":[
-        "Teraina"
-    ],
-    "name:est_x_preferred":[
-        "Teraina"
-    ],
     "name:fas_x_preferred":[
         "\u062a\u0631\u0627\u06cc\u0646\u0627"
-    ],
-    "name:fin_x_preferred":[
-        "Teraina"
-    ],
-    "name:fra_x_preferred":[
-        "Teraina"
     ],
     "name:glg_x_preferred":[
         "Atol Teraina"
     ],
     "name:heb_x_preferred":[
         "\u05d8\u05e8\u05d9\u05d9\u05e0\u05d4"
-    ],
-    "name:hrv_x_preferred":[
-        "Teraina"
-    ],
-    "name:ind_x_preferred":[
-        "Teraina"
-    ],
-    "name:ita_x_preferred":[
-        "Teraina"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30c6\u30e9\u30a4\u30ca\u5cf6"
-    ],
-    "name:kor_x_preferred":[
-        "\ud14c\ub77c\uc774\ub098\uc12c"
-    ],
-    "name:lit_x_preferred":[
-        "Teraina"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0422\u0435\u0440\u0430\u0438\u043d\u0430"
-    ],
-    "name:nld_x_preferred":[
-        "Teraina"
-    ],
-    "name:por_x_preferred":[
-        "Teraina"
-    ],
-    "name:rus_x_preferred":[
-        "\u0422\u0435\u0440\u0430\u0438\u043d\u0430"
-    ],
-    "name:spa_x_preferred":[
-        "Teraina"
-    ],
-    "name:swe_x_preferred":[
-        "Teraina"
-    ],
-    "name:tur_x_preferred":[
-        "Teraina"
-    ],
-    "name:zho_x_preferred":[
-        "\u6cf0\u62c9\u4f0a\u7d0d\u5cf6"
     ],
     "qs:name":"Uteute Village",
     "qs:photos_9r":0,
@@ -129,7 +152,7 @@
         }
     ],
     "wof:id":890445655,
-    "wof:lastmodified":1690938170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uteute Village",
     "wof:parent_id":-1,
     "wof:placetype":"locality",
